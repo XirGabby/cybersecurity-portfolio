@@ -6,16 +6,20 @@ penetration testing, phishing analysis.
 
 [LinkedIn](https://www.linkedin.com/in/xirgabby) · [@xirgabby](https://github.com/XirGabby)
 
-## Sprint index
+## Cyblack sprints
+
+All sprint reports live in [`cyblack-sprints/`](cyblack-sprints/), one folder per sprint.
+
+### Sprint index
 
 | Sprint | Area | Reports |
 | --- | --- | --- |
-| 01 | Threat intelligence | [Report](sprint-01-threat-intelligence/threat-intelligence-report.docx) · [Individual report](sprint-01-threat-intelligence/individual-report.pdf) |
-| 02 | Cloud security — Azure Firewall | [Lab report](sprint-02-cloud-security/azure-firewall-lab-report.pdf) · [Individual report](sprint-02-cloud-security/individual-report.docx) |
+| 01 | Threat intelligence | [Report](cyblack-sprints/sprint-01-threat-intelligence/threat-intelligence-report.docx) · [Individual report](cyblack-sprints/sprint-01-threat-intelligence/individual-report.pdf) |
+| 02 | Cloud security — Azure Firewall | [Lab report](cyblack-sprints/sprint-02-cloud-security/azure-firewall-lab-report.pdf) · [Individual report](cyblack-sprints/sprint-02-cloud-security/individual-report.docx) |
 | — | Completed under NDA | Details withheld |
-| 04 | GRC — cryptography & key management policy | [SF-POL-010 policy](sprint-04-grc-cryptography-policy/SF-POL-010-cryptography-and-key-management-policy.docx) · [Individual report](sprint-04-grc-cryptography-policy/individual-report.pdf) |
-| 05 | Vuln Bank penetration test (frontend) | [Test report](sprint-05-vuln-bank-pentest/vuln-bank-frontend-penetration-test-report.pdf) · [Individual report](sprint-05-vuln-bank-pentest/individual-report.pdf) |
-| 06 | Email / phishing analysis *(in progress)* | [Analysis report](sprint-06-email-analysis/email-analysis-report.pdf) |
+| 04 | GRC — cryptography & key management policy | [SF-POL-010 policy](cyblack-sprints/sprint-04-grc-cryptography-policy/SF-POL-010-cryptography-and-key-management-policy.docx) · [Individual report](cyblack-sprints/sprint-04-grc-cryptography-policy/individual-report.pdf) |
+| 05 | Vuln Bank penetration test (frontend) | [Test report](cyblack-sprints/sprint-05-vuln-bank-pentest/vuln-bank-frontend-penetration-test-report.pdf) · [Individual report](cyblack-sprints/sprint-05-vuln-bank-pentest/individual-report.pdf) |
+| 06 | Email / phishing analysis *(in progress)* | [Analysis report](cyblack-sprints/sprint-06-email-analysis/email-analysis-report.pdf) |
 
 ## What I did
 
