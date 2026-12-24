@@ -10,7 +10,12 @@ Worked the full chain inside an authorised lab, then reported findings with impa
 
 ## Evidence
 
-Task-by-task briefs and practice notes: [tasks.md](tasks.md). Screenshots and report evidence are being added.
+Task-by-task briefs and practice notes: [tasks.md](tasks.md).
+
+Report evidence:
+
+- [Vuln Bank frontend penetration test report (PDF)](vuln-bank-frontend-penetration-test-report.pdf)
+- [Individual report (PDF)](individual-report.pdf)
 
 ## Findings & remediation
 

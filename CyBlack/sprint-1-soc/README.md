@@ -10,7 +10,11 @@ Triaged alerts end to end — validate the user/device, decide true or false pos
 
 ## Evidence
 
-Task-by-task briefs and practice notes: [tasks.md](tasks.md). Screenshots and report evidence are being added.
+Task-by-task briefs and practice notes: [tasks.md](tasks.md).
+
+Report evidence:
+
+- [Email analysis report (PDF)](email-analysis-report.pdf)
 
 ## Findings & remediation
 

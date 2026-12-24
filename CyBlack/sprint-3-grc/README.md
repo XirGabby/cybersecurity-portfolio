@@ -10,7 +10,12 @@ Mapped controls to frameworks, built risk registers, and presented findings in b
 
 ## Evidence
 
-Task-by-task briefs and practice notes: [tasks.md](tasks.md). Screenshots and report evidence are being added.
+Task-by-task briefs and practice notes: [tasks.md](tasks.md).
+
+Report evidence:
+
+- [SF-POL-010 — Cryptography and Key Management Policy (DOCX)](SF-POL-010-cryptography-and-key-management-policy.docx)
+- [Individual report (PDF)](individual-report.pdf)
 
 ## Findings & remediation
 

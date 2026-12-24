@@ -10,7 +10,12 @@ Built and verified each control in Azure, documented evidence, and cleaned up re
 
 ## Evidence
 
-Task-by-task briefs and practice notes: [tasks.md](tasks.md). Screenshots and report evidence are being added.
+Task-by-task briefs and practice notes: [tasks.md](tasks.md).
+
+Report evidence:
+
+- [Azure Firewall lab report (PDF)](azure-firewall-lab-report.pdf)
+- [Individual report (DOCX)](individual-report.docx)
 
 ## Findings & remediation
 
