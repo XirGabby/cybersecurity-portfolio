@@ -15,6 +15,7 @@ Task-by-task briefs and practice notes: [tasks.md](tasks.md).
 Report evidence:
 
 - [Email analysis report (PDF)](email-analysis-report.pdf)
+- [Incident write-up — email threat investigation](incident-writeup-email-threat.md)
 
 ## Findings & remediation
 

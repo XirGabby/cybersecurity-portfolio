@@ -1,0 +1,24 @@
+title: Repeated Login Failures From Single Source
+id: 49c8b472-279e-4d13-b7b2-7faee652aeb7
+status: test
+description: Matches failed login responses for correlation into a burst alert (password spray / brute force), from SOC suspicious sign-in triage practice. Apply a count threshold per source IP in your SIEM correlation layer; Sigma matches single events.
+references:
+    - https://github.com/XirGabby/cybersecurity-portfolio/tree/main/CyBlack/sprint-1-soc
+author: xirgabby
+date: 2026/12/24
+logsource:
+    category: webserver
+detection:
+    selection:
+        cs-uri-stem|contains:
+            - '/login'
+            - '/signin'
+            - '/auth'
+        sc-status:
+            - 401
+            - 403
+    condition: selection
+falsepositives:
+    - Users mistyping passwords (threshold tuning handles this)
+    - Expired-token API clients retrying
+level: medium

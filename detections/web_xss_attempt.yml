@@ -1,0 +1,25 @@
+title: XSS Attempt In Web Request
+id: e8f923f4-52c8-428e-bad2-913ba2bffc2a
+status: test
+description: Detects script-injection patterns in web request URIs, based on a stored XSS finding from an authorised frontend penetration test. Tune against legitimate rich-text input.
+references:
+    - https://github.com/XirGabby/cybersecurity-portfolio/tree/main/CyBlack/sprint-2-ethical-hacking
+author: xirgabby
+date: 2026/12/24
+logsource:
+    category: webserver
+detection:
+    selection:
+        cs-uri-query|contains:
+            - '<script'
+            - '%3cscript'
+            - 'onerror='
+            - 'onload='
+            - 'javascript:'
+            - '<svg'
+            - '<img'
+    condition: selection
+falsepositives:
+    - Legitimate rich-text or code-sharing applications
+    - Security scanners run by your own team
+level: high
