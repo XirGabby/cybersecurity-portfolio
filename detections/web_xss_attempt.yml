@@ -3,7 +3,7 @@ id: e8f923f4-52c8-428e-bad2-913ba2bffc2a
 status: test
 description: Detects script-injection patterns in web request URIs, based on a stored XSS finding from an authorised frontend penetration test. Tune against legitimate rich-text input.
 references:
-    - https://github.com/XirGabby/cybersecurity-portfolio/tree/main/CyBlack/sprint-2-ethical-hacking
+    - https://github.com/XirGabby/cybersecurity-portfolio/tree/main/CyBlack/sprint-5-ethical-hacking
 author: xirgabby
 date: 2026/12/24
 logsource:

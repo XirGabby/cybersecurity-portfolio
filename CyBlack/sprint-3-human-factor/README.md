@@ -1,4 +1,4 @@
-# Sprint 4 — Human Factor
+# Sprint 3 — Human Factor in Cybersecurity
 
 ## What it was
 
@@ -6,7 +6,7 @@ The people side: phishing and pretexting, password behaviour, awareness-campaign
 
 ## What I did
 
-Researched real human-factor case studies and designed a security awareness campaign.
+Researched real human-factor case studies and designed a custom security awareness campaign in VIVIDA Studio (Task 2): audience, objectives, messages, phishing/social-engineering scenarios, delivery plan, metrics/KPIs, accessibility and evaluation.
 
 ## Evidence
 

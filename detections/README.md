@@ -1,7 +1,7 @@
 # Detection rules (Sigma)
 
 Sigma rules written from my own findings — Vuln Bank frontend pentest
-(CyBlack Sprint 2) and SOC alert work (Sprint 1). SigmaHQ format, so
+(CyBlack Sprint 5) and SOC alert work (Sprint 6). SigmaHQ format, so
 they convert to Splunk, Wazuh and other SIEMs with `sigma-cli`.
 
 | Rule | From | Level |

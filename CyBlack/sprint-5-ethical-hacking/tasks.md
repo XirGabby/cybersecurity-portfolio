@@ -1,4 +1,4 @@
-# Sprint 2 — Ethical Hacking
+# Sprint 5 — Ethical Hacking
 
 Authorised penetration-testing practice only: lab setup, scope, reconnaissance, web/API/AI exploitation, privilege escalation, reporting and presentation. Never test systems without written authorisation.
 

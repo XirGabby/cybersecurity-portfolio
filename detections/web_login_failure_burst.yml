@@ -3,7 +3,7 @@ id: 49c8b472-279e-4d13-b7b2-7faee652aeb7
 status: test
 description: Matches failed login responses for correlation into a burst alert (password spray / brute force), from SOC suspicious sign-in triage practice. Apply a count threshold per source IP in your SIEM correlation layer; Sigma matches single events.
 references:
-    - https://github.com/XirGabby/cybersecurity-portfolio/tree/main/CyBlack/sprint-1-soc
+    - https://github.com/XirGabby/cybersecurity-portfolio/tree/main/CyBlack/sprint-6-security-operations
 author: xirgabby
 date: 2026/12/24
 logsource:

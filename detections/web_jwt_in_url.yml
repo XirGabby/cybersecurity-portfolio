@@ -3,7 +3,7 @@ id: 8804dfe5-b037-414b-8c34-1ae33ffe868f
 status: test
 description: Detects JWT-shaped tokens passed in URL query strings, where they leak into logs, browser history and referrer headers. Based on JWT/session handling findings from an authorised frontend penetration test.
 references:
-    - https://github.com/XirGabby/cybersecurity-portfolio/tree/main/CyBlack/sprint-2-ethical-hacking
+    - https://github.com/XirGabby/cybersecurity-portfolio/tree/main/CyBlack/sprint-5-ethical-hacking
 author: xirgabby
 date: 2026/12/24
 logsource:

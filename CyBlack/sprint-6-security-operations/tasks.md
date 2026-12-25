@@ -1,6 +1,6 @@
-# Sprint 5 — Cloud Security
+# Sprint 6 — Security Operations (SOC)
 
-Azure cloud-security labs: identity and access, network protection, data security and threat monitoring. Use a dedicated resource group, watch premium-feature costs, document evidence and clean up resources after practice.
+Security Operations Center practice: incident playbooks, vulnerability management, custom alerts, suspicious sign-ins, email threats, malware analysis, mobile devices, team reporting and lessons learned.
 
 
 ## Practice method
@@ -9,25 +9,23 @@ For each task: read the brief, set a timer, do the work without looking at old a
 
 ## Task index
 
-1. Cloud Security: First Steps
-2. Lab 01: Role Based Access Control
-3. Lab 02: Network Security Groups and Application Security Groups
-4. Lab 03: Azure Firewall
-5. Lab 04: Configuring and Securing ACR and AKS
-6. Lab 05: Service Endpoints and Securing Storage
-7. Lab 06: Create a Log Analytics Workspace, Azure Storage Account, and Data Collection Rule (DCR)
-8. Lab 07: Configuring Microsoft Defender for Cloud Enhanced Security Features for Servers
-9. Lab 08: Enable Just-in-Time Access on VMs
-10. Lab 09: Microsoft Sentinel
-11. Cloud Security: Individual Report
-12. Cloud Security: Team Report
+1. Create Incident Playbooks
+2. Vulnerability Management: Microsoft Patch Tuesday
+3. Security Operation Brief
+4. Challenge: Create Custom Alerts
+5. Investigate Suspicious Sign Ins
+6. Team Report
+7. Investigate Active Email Threats
+8. Malware Analysis
+9. Vulnerability Management: Mobile Devices
+10. Lessons Learned From Security Operations: Individual
 
-## 1. Cloud Security: First Steps
+## 1. Create Incident Playbooks
 
 
 ### Brief
 
-Practical labs implement and manage security controls, identity and access, network protection, data security and threat monitoring in Azure. Prerequisites: active Azure subscription, Contributor/Owner access, Azure Portal/PowerShell/CLI familiarity. Some labs use premium features. Clean up resources; dedicated resource group recommended.
+Develop incident playbooks for malware outbreak, phishing, insider threat and privileged account compromise. Define detection, containment, eradication, recovery, lessons learned, roles and escalation. Next steps: review existing playbooks, draft missing scenarios, validate with a tabletop exercise. Resource: Malware Outbreak Playbook — incidentresponse.org/playbooks/malware-outbreak.
 
 ### Practice checklist
 
@@ -41,12 +39,12 @@ Practical labs implement and manage security controls, identity and access, netw
 
 
 
-## 2. Lab 01: Role Based Access Control
+## 2. Vulnerability Management: Microsoft Patch Tuesday
 
 
 ### Brief
 
-Azure RBAC: built-in and custom roles, scope at management group/subscription/resource group/resource, assignments, least privilege, deny assignments and access reviews. Four exercise subtasks.
+Review latest Microsoft Patch Tuesday releases. Identify critical or actively exploited vulnerabilities, affected systems, CVSS/severity, patching priority and remediation timeline. Produce a mini-report with recommendations.
 
 ### Practice checklist
 
@@ -60,12 +58,12 @@ Azure RBAC: built-in and custom roles, scope at management group/subscription/re
 
 
 
-## 3. Lab 02: Network Security Groups and Application Security Groups
+## 3. Security Operation Brief
 
 
 ### Brief
 
-NSG and ASG rules, priorities, inbound/outbound traffic, service tags, micro-segmentation and traffic validation. Two exercise subtasks.
+Sprint brief and resources: MITRE ATT&CK, CrowdStrike incident response plan, NCSC incident management guidance, IOC resources, identity-compromise resources, malware playbook, any.run, urlscan, Mimecast and Google Drive resources. Covers SOC triage, incident response lifecycle, threat intel, malware and phishing analysis.
 
 ### Practice checklist
 
@@ -79,12 +77,12 @@ NSG and ASG rules, priorities, inbound/outbound traffic, service tags, micro-seg
 
 
 
-## 4. Lab 03: Azure Firewall
+## 4. Challenge: Create Custom Alerts
 
 
 ### Brief
 
-Deploy Azure Firewall. Configure network, application and DNAT rules, FQDN filtering, logging, route tables and forced tunnelling. Validate traffic. One exercise subtask.
+Create custom detection and alert rules for suspicious activity such as impossible travel, privilege escalation and malware indicators. Tune thresholds to reduce false positives. Document alert logic, severity, response actions and test the alerts.
 
 ### Practice checklist
 
@@ -98,12 +96,12 @@ Deploy Azure Firewall. Configure network, application and DNAT rules, FQDN filte
 
 
 
-## 5. Lab 04: Configuring and Securing ACR and AKS
+## 5. Investigate Suspicious Sign Ins
 
 
 ### Brief
 
-Secure Azure Container Registry and Azure Kubernetes Service: private endpoints, RBAC, image scanning, network policies, secrets and policy. One exercise subtask.
+Investigate suspicious sign-in alerts. Validate user, device, location and IP reputation; check MFA and password spray/brute-force indicators; decide true or false positive; recommend containment such as revoke sessions, reset password or block IP; document findings.
 
 ### Practice checklist
 
@@ -117,12 +115,12 @@ Secure Azure Container Registry and Azure Kubernetes Service: private endpoints,
 
 
 
-## 6. Lab 05: Service Endpoints and Securing Storage
+## 6. Team Report
 
 
 ### Brief
 
-VNet service endpoints and private endpoints, storage firewall, secure transfer, encryption, SAS/access keys and Defender for Storage. One exercise subtask.
+Compile the team SOC report. Subtasks: Executive Summary; Introduction; Scope and Objectives; Methodology; Findings on Incident Playbooks, Vulnerability Management, Custom Alerts, Suspicious Sign-Ins, Email Threats, Malware Analysis and Mobile Devices; Risk Assessment; Recommendations; Conclusion; References; Appendix.
 
 ### Practice checklist
 
@@ -136,12 +134,12 @@ VNet service endpoints and private endpoints, storage firewall, secure transfer,
 
 
 
-## 7. Lab 06: Create a Log Analytics Workspace, Azure Storage Account, and Data Collection Rule (DCR)
+## 7. Investigate Active Email Threats
 
 
 ### Brief
 
-Create a Log Analytics workspace, storage account and Data Collection Rule/Azure Monitor Agent. Collect logs and metrics, run KQL queries, manage retention and cost. Four exercise subtasks.
+Investigate active phishing and malicious email threats: headers, SPF/DKIM/DMARC, URLs, attachments, recipients, delivery and remediation. Block indicators. Includes one subtask and a 0/6 email-triage checklist in task board.
 
 ### Practice checklist
 
@@ -155,12 +153,12 @@ Create a Log Analytics workspace, storage account and Data Collection Rule/Azure
 
 
 
-## 8. Lab 07: Configuring Microsoft Defender for Cloud Enhanced Security Features for Servers
+## 8. Malware Analysis
 
 
 ### Brief
 
-Enable Defender for Servers plans, endpoint protection, vulnerability assessment, just-in-time access, file integrity monitoring, regulatory compliance and Secure Score recommendations.
+Analyse malware samples in a safe sandbox: static and dynamic analysis, hashes, behaviour, persistence, C2, IOCs, YARA and detection recommendations. task board showed two other links including Fortinet resources; no attachment file was visible.
 
 ### Practice checklist
 
@@ -174,12 +172,12 @@ Enable Defender for Servers plans, endpoint protection, vulnerability assessment
 
 
 
-## 9. Lab 08: Enable Just-in-Time Access on VMs
+## 9. Vulnerability Management: Mobile Devices
 
 
 ### Brief
 
-Implement just-in-time VM access to reduce attack surface. Enable JIT on VMs, configure ports, source IPs and duration, request/approve access and audit logs. Three exercise subtasks.
+Assess mobile device vulnerabilities and MDM posture: OS/app patching, jailbreak/root, encryption, conditional access, lost/stolen devices and BYOD risks. Prioritise remediation and produce a mini-report.
 
 ### Practice checklist
 
@@ -193,50 +191,12 @@ Implement just-in-time VM access to reduce attack surface. Enable JIT on VMs, co
 
 
 
-## 10. Lab 09: Microsoft Sentinel
+## 10. Lessons Learned From Security Operations: Individual
 
 
 ### Brief
 
-Deploy and configure Microsoft Sentinel for SIEM and SOAR: workspace, data connectors, analytics rules, incidents, hunting/KQL, workbooks and automation/playbooks.
-
-### Practice checklist
-
-- [ ] Re-read the brief and define scope, assumptions and safety limits.
-- [ ] Complete the task from scratch and capture evidence/screenshots.
-- [ ] Write findings, impact, recommendations and references.
-- [ ] Compare with the original work and list gaps to improve.
-- [ ] Record lessons learnt, skills gained and next practice step.
-
-### My notes
-
-
-
-## 11. Cloud Security: Individual Report
-
-
-### Brief
-
-Individual report and reflection on cloud labs: skills, findings, challenges, security recommendations and lessons learnt.
-
-### Practice checklist
-
-- [ ] Re-read the brief and define scope, assumptions and safety limits.
-- [ ] Complete the task from scratch and capture evidence/screenshots.
-- [ ] Write findings, impact, recommendations and references.
-- [ ] Compare with the original work and list gaps to improve.
-- [ ] Record lessons learnt, skills gained and next practice step.
-
-### My notes
-
-
-
-## 12. Cloud Security: Team Report
-
-
-### Brief
-
-Team report compiling lab outcomes, architecture and security controls, findings and recommendations. Checklist 0/6.
+Individual reflection: lessons learnt, skills gained, challenges faced, tools used, areas for improvement and next steps.
 
 ### Practice checklist
 

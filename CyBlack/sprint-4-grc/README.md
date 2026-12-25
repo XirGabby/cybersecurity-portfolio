@@ -1,4 +1,4 @@
-# Sprint 3 — GRC
+# Sprint 4 — GRC
 
 ## What it was
 

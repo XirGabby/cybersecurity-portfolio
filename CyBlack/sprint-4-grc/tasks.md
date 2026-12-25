@@ -1,4 +1,4 @@
-# Sprint 3 — GRC
+# Sprint 4 — GRC
 
 Governance, risk and compliance practice: frameworks, gap analysis, risk registers, audit readiness, team reporting and stakeholder presentation.
 

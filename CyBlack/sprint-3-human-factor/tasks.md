@@ -1,4 +1,4 @@
-# Sprint 4 — Human Factor
+# Sprint 3 — Human Factor in Cybersecurity
 
 Human-centred security practice: social engineering, behaviour change, awareness campaign design, accessibility, reporting and presentation.
 

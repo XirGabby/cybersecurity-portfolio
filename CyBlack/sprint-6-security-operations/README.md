@@ -1,4 +1,4 @@
-# Sprint 1 — SOC
+# Sprint 6 — Security Operations (SOC)
 
 ## What it was
 

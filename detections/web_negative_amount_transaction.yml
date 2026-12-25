@@ -3,7 +3,7 @@ id: 659e07b7-4c48-4178-802d-beba303c80bd
 status: test
 description: Detects negative monetary amounts in transaction-style requests, a transaction-logic abuse pattern found in an authorised banking frontend penetration test. Server-side validation should reject these; attempts are worth alerting on.
 references:
-    - https://github.com/XirGabby/cybersecurity-portfolio/tree/main/CyBlack/sprint-2-ethical-hacking
+    - https://github.com/XirGabby/cybersecurity-portfolio/tree/main/CyBlack/sprint-5-ethical-hacking
 author: xirgabby
 date: 2026/12/24
 logsource:

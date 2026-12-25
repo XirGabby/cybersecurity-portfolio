@@ -1,6 +1,6 @@
 # Incident write-up — Active email threat investigation (lab)
 
-SOC-ticket format, from CyBlack Sprint 1 (SOC), Task 7: *Investigate
+SOC-ticket format, from CyBlack Sprint 6 (Security Operations / SOC), Task 7: *Investigate
 Active Email Threats*. This was a training/lab investigation, not a
 production incident. Fields the condensed sprint material does not
 record are marked **unknown** rather than filled in.
@@ -17,11 +17,11 @@ record are marked **unknown** rather than filled in.
 | When | What |
 |---|---|
 | Unknown | Suspicious email received / assigned for investigation |
-| Sprint 1 | Headers examined: sender, Reply-To, routing |
-| Sprint 1 | SPF / DKIM / DMARC results checked |
-| Sprint 1 | URLs and attachments inspected without clicking/executing |
-| Sprint 1 | Recipients and delivery scope identified |
-| Sprint 1 | Indicators blocked; remediation documented in report |
+| Sprint 6 | Headers examined: sender, Reply-To, routing |
+| Sprint 6 | SPF / DKIM / DMARC results checked |
+| Sprint 6 | URLs and attachments inspected without clicking/executing |
+| Sprint 6 | Recipients and delivery scope identified |
+| Sprint 6 | Indicators blocked; remediation documented in report |
 
 ## Evidence
 
