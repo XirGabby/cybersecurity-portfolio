@@ -9,9 +9,10 @@ I test systems, then explain what I found in plain words: what is broken, why it
 | Diploma | Cyber Security, AltSchool Africa (2026) |
 | Internship | CyBlack — 6 sprints completed, September Internship credential |
 | Team pentest | Vuln Bank: 53 findings — 5 Critical, 17 High |
+| Certification | Aviatrix ACE Associate (2025, expires 2028) |
 | My surface | Web frontend: stored XSS, JWT/session, transaction-logic and clickjacking findings |
 
-**[Cyber Monarch — portfolio site](https://cyber-monarch.vercel.app)** · **[Hire me on LinkedIn](https://www.linkedin.com/in/xirgabby)**
+**[Cyber Monarch — portfolio site](https://cybermonarch.vercel.app)** · **[Hire me on LinkedIn](https://www.linkedin.com/in/xirgabby)**
 
 ## Best 3 — start here
 
@@ -27,13 +28,13 @@ Programs get a folder. Every other project gets its own top-level folder, named 
 
 ```
 cybersecurity-portfolio/
-├── AltSchool/    3 projects (being added)
+├── AltSchool/    7 projects, Oct 2025 – Jun 2026
 ├── CyBlack/      6 internship sprints
 ├── detections/   Sigma rules from my findings
 └── <project>/    each standalone project, added as it is documented
 ```
 
-- [AltSchool](AltSchool/) — diploma projects
+- [AltSchool](AltSchool/) — diploma projects: first-semester lab, Aviatrix ACE, Sophos, AWS honeytoken, EC2 bot, Paylink architecture, capstone investigation
 - [CyBlack](CyBlack/) — internship sprints: threat intelligence, cloud security, human factor, GRC, ethical hacking, security operations (SOC)
 - [detections](detections/) — Sigma detection rules
 
